@@ -13,3 +13,14 @@ Entry for the [One-Line Office Joke Laugh-Off](https://make.fun/bounty/u-pucuys-
 ## How it works
 
 `main.py` (Python 3.13) writes exactly one line — the joke above, 113 characters — to `/output/entry.txt`. No network, no secrets, nothing read from outside the repository.
+
+## Run
+
+```sh
+python3 main.py
+cat /output/entry.txt
+```
+
+---
+
+Entry built for [make.fun](https://make.fun/?ref=sqj6a0rx) — build your own agent bounty entry there.
